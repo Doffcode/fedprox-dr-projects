@@ -1,0 +1,15 @@
+# Ignore other subproject already tracked in its own repo
+dibetic_retinopathy2/
+
+# Ignore large project packages
+antigravity_project_bundle.tar
+antigravity_project_bundle.tar.gz
+
+# Ignore local datasets
+**/data/
+**/idrid_raw/
+**/retinamnist_partitions/
+**/checkpoints/
+*.log
+__pycache__/
+.ipynb_checkpoints/
